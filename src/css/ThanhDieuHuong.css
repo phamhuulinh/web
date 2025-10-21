@@ -1,0 +1,96 @@
+/* Toàn bộ thanh điều hướng bên trái */
+.content-navigation {
+  width: 260px;
+  height: 100vh;
+  background: #1e88e5; 
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: 3px 0 8px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  text-align: center;
+  top: 0;
+  left: 0;
+  color: #fff;
+}
+
+/* Phần tiêu đề */
+.content-header {
+  width: 100%;
+  height: 160px;
+  padding: 20px 0;
+  background: #1e88e5;
+  text-align: center;
+  margin-bottom: 25px;
+  width: 100%;
+  
+}
+
+.content-header h2 {
+  font-size: 22px;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.content-header p {
+  font-size: 14px;
+  color: #ffffff;
+  margin: 0;
+  padding-bottom: 25px;
+  border-bottom: 2px solid rgb(162, 255, 154);
+}
+
+/* Danh sách menu */
+.menu-page {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Từng mục menu */
+.menu-page li {
+  margin: 10px 0;
+}
+
+/* Liên kết trong menu */
+.menu-page li a {
+  text-decoration: none;
+  color: #96d7ffdc;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+/* Hiệu ứng hover */
+.menu-page li a:hover {
+  background: #b13737;
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+/* Icon nhỏ */
+.menu-page li a span.icon {
+  font-size: 18px;
+}
+
+/* Responsive — khi màn nhỏ */
+@media (max-width: 768px) {
+  .content-navigation {
+    width: 180px;
+    padding: 15px 10px;
+  }
+
+  .content-header h2 {
+    font-size: 18px;
+  }
+
+  .menu-page li a  {
+    font-size: 130px;
+    padding: 8px 10px;
+  }
+}

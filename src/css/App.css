@@ -1,0 +1,46 @@
+/* Toàn bộ layout chính */
+.app-container {
+  display: flex;
+  gap: 10px;
+  font-family: 'Sans-serif', Arial, sans-serif;
+  background-color: #2490c2;
+  height: 100vh;
+}
+
+/* Sidebar bên trái */
+.sidebar {
+  flex: 1; /* chia đều chiều rộng */
+  width: 250px;
+  height: 100%;
+  background: #f1f5f9;
+  padding: 20px;
+  box-shadow: 3px 0 8px rgba(0, 0, 0, 0.2);
+  position: fixed; /* giữ cố định bên trái */
+  display: block;
+
+}
+
+/* Nội dung hiển thị bên phải */
+.app-content {
+  flex: 2;
+  left: 300px;
+  height: 100%;
+  margin-left: 290px; /* chừa khoảng cho sidebar */
+  padding: 30px;
+  background-color: #eefafa;
+  overflow-y: auto;
+  right: 0;
+}
+
+
+/* Responsive khi màn nhỏ */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 180px;
+  }
+
+  .app-content {
+    margin-left: 180px;
+    padding: 20px;
+  }
+}
